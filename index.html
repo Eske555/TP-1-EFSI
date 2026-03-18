@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menú Principal</title>
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+  }
+
+  .menu {
+    text-align: center;
+  }
+
+  h1 {
+    margin-bottom: 40px;
+    font-size: 40px;
+    text-shadow: 0 0 10px #00f7ff;
+  }
+
+  .botones {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  button {
+    padding: 20px 40px;
+    font-size: 18px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    background: #00c6ff;
+    color: black;
+    box-shadow: 0 0 15px #00c6ff;
+  }
+
+  button:hover {
+    transform: scale(1.1);
+    background: #00f7ff;
+    box-shadow: 0 0 25px #00f7ff;
+  }
+
+  .desafio {
+    background: #ff4d4d;
+    box-shadow: 0 0 15px #ff4d4d;
+  }
+
+  .desafio:hover {
+    background: #ff1a1a;
+    box-shadow: 0 0 25px #ff1a1a;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="menu">
+  <h1>🚀 Menú Principal</h1>
+
+  <div class="botones">
+    <button onclick="irPagina('index2.html')">Ir a Ejercicios</button>
+    <button class="desafio" onclick="irPagina('desafiofinal.html')">🔥 Desafío Final</button>
+  </div>
+</div>
+
+<script>
+  function irPagina(pagina) {
+    window.location.href = pagina;
+  }
+</script>
+
+</body>
+</html>
